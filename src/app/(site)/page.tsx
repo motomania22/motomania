@@ -3,7 +3,7 @@ import { useState, useRef } from 'react'
 import Image from 'next/image'
 import styles from './home.module.css'
 
-const WA = '543624526860'
+const WA = '5493624526860'
 
 export default function HomePage() {
   const [leadStatus, setLeadStatus] = useState('')

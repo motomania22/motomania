@@ -31,7 +31,7 @@ export default function MetodosDeEnvioPage() {
             <div className={styles.cardIcon}>🏪</div>
             <h2>Retiro en local</h2>
             <p>Retirá tu pedido directamente en nuestro local en Colonia Elisa sin costo de envío.</p>
-            <p style={{ marginTop: '.5rem', fontWeight: 600, color: '#1a1a1a' }}>📍 Roberto Mora 485, Colonia Elisa</p>
+            <p style={{ marginTop: '.5rem', fontWeight: 600, color: '#1a1a1a' }}>📍 Roberto Mora 483, Colonia Elisa</p>
           </div>
 
           <div className={styles.card}>
@@ -54,7 +54,7 @@ export default function MetodosDeEnvioPage() {
 
         <div className={styles.nota}>
           <p>¿Querés saber el costo de envío a tu localidad?</p>
-          <a href="https://wa.me/5403624526860" className={styles.waBtn} target="_blank" rel="noopener">
+          <a href="https://wa.me/5493624526860" className={styles.waBtn} target="_blank" rel="noopener">
             Consultar costo de envío
           </a>
         </div>

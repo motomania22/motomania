@@ -5,7 +5,7 @@ import styles from '../home.module.css'
 type Item = { name: string }
 
 const ITEMS_PER_PAGE = 100
-const WA = '543624526860'
+const WA = '5493624526860'
 
 export default function CatalogoPage() {
   const [items, setItems] = useState<Item[]>([])

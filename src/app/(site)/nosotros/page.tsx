@@ -79,7 +79,7 @@ export default function NosotrosPage() {
       <section className={styles.cta}>
         <h2>¿Querés conocernos?</h2>
         <p>Visitanos en el local o escribinos por WhatsApp.</p>
-        <a href="https://wa.me/5403624526860" className={styles.ctaBtn} target="_blank" rel="noopener">
+        <a href="https://wa.me/5493624526860" className={styles.ctaBtn} target="_blank" rel="noopener">
           Contactar por WhatsApp
         </a>
       </section>

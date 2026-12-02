@@ -46,7 +46,7 @@ export default function MediosDePagoPage() {
 
         <div className={styles.nota}>
           <p>💡 <strong>¿Tenés dudas sobre los medios de pago?</strong> Consultanos por WhatsApp antes de venir.</p>
-          <a href="https://wa.me/5403624526860" className={styles.waBtn} target="_blank" rel="noopener">
+          <a href="https://wa.me/5493624526860" className={styles.waBtn} target="_blank" rel="noopener">
             Consultar por WhatsApp
           </a>
         </div>
