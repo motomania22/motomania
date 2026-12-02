@@ -3,7 +3,7 @@ import styles from './ubicacion.module.css'
 
 export const metadata: Metadata = {
   title: 'Ubicación',
-  description: 'Encontranos en Roberto Mora 485, Colonia Elisa, Chaco. Horarios de atención y cómo llegar a Motomania.',
+  description: 'Encontranos en Roberto Mora 483, Colonia Elisa, Chaco. Horarios de atención y cómo llegar a Motomania.',
 }
 
 export default function UbicacionPage() {
@@ -20,7 +20,7 @@ export default function UbicacionPage() {
           <div className={styles.info}>
             <div className={styles.card}>
               <h2>Dirección</h2>
-              <p className={styles.address}>Roberto Mora 485<br />Colonia Elisa, Chaco</p>
+              <p className={styles.address}>Roberto Mora 483<br />Colonia Elisa, Chaco</p>
               <a
                 href="https://www.google.com/maps/place/Motomania/@-26.9295223,-59.5182205,15z"
                 target="_blank"

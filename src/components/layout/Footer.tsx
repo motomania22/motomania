@@ -22,7 +22,7 @@ export default function Footer() {
           <li>
             <a href="https://www.google.com/maps/place/Motomania/@-26.9295223,-59.5182205,15z" target="_blank" rel="noopener">
               <Image src="/img/location.png" alt="Ubicación" width={18} height={18} />
-              Roberto Mora 485, Colonia Elisa
+              Roberto Mora 483, Colonia Elisa
             </a>
           </li>
         </ul>
