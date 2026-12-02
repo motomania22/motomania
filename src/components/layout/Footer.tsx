@@ -8,9 +8,9 @@ export default function Footer() {
       <div className="links-footer">
         <ul>
           <li>
-            <a href="https://wa.me/5403624526860" target="_blank" rel="noopener">
+            <a href="https://wa.me/5493624526860" target="_blank" rel="noopener">
               <Image src="/img/whatsapp.png" alt="WhatsApp" width={22} height={22} />
-              +54 3624-526860
+              +54 9 362 452-6860
             </a>
           </li>
           <li>

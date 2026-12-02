@@ -6,7 +6,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
     <>
       <Header />
       <main>{children}</main>
-      <a href="https://wa.me/5403624526860" className="whatsapp-float" target="_blank" rel="noopener">
+      <a href="https://wa.me/5493624526860" className="whatsapp-float" target="_blank" rel="noopener">
         <img src="/img/whatsapp.png" alt="WhatsApp" />
       </a>
       <Footer />

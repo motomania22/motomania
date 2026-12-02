@@ -54,7 +54,7 @@ export default function MetodosDeEnvioPage() {
 
         <div className={styles.nota}>
           <p>¿Querés saber el costo de envío a tu localidad?</p>
-          <a href="https://wa.me/5403624526860" className={styles.waBtn} target="_blank" rel="noopener">
+          <a href="https://wa.me/5493624526860" className={styles.waBtn} target="_blank" rel="noopener">
             Consultar costo de envío
           </a>
         </div>

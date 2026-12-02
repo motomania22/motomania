@@ -43,8 +43,8 @@ export default function UbicacionPage() {
             <div className={styles.card}>
               <h2>Contacto directo</h2>
               <div className={styles.contactLinks}>
-                <a href="https://wa.me/5403624526860" target="_blank" rel="noopener" className={styles.wa}>
-                  📱 WhatsApp: +54 3624-526860
+                <a href="https://wa.me/5493624526860" target="_blank" rel="noopener" className={styles.wa}>
+                  📱 WhatsApp: +54 9 362 452-6860
                 </a>
                 <a href="https://www.facebook.com/p/Motomania-100054418451961/?locale=es_LA" target="_blank" rel="noopener" className={styles.fb}>
                   📘 Facebook: Motomania

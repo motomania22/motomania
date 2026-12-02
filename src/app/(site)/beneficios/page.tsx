@@ -210,7 +210,7 @@ export default function BeneficiosPage() {
           <p>Registrate ahora y empezá a disfrutar de todos los beneficios</p>
           <div className={styles.ctaBtns}>
             <Link href="/register" className={styles.ctaPrimary}>Registrarme ahora</Link>
-            <a href="https://wa.me/5403624526860" className={styles.ctaSecondary} target="_blank" rel="noopener">
+            <a href="https://wa.me/5493624526860" className={styles.ctaSecondary} target="_blank" rel="noopener">
               Consultar por WhatsApp
             </a>
           </div>
